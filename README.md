@@ -7,7 +7,7 @@ I work mostly as a Full-Stack Dev
 I have a beginner level experince in Python,Java,React,JavaSript,HTML,CSS,TAilwindCss,MySQl,Mongodb,C,C++.
 Based on that i have worked on college projects as well as personal projects.
 
-🌱 I’m currently learning : Devops 
+🌱 I’m currently learning : Devops ,framer ,dsa and logic building 
 
 
  
