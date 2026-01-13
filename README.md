@@ -1,13 +1,13 @@
 ## Hi there 👋
 I'm Arya , a Enginnering Student based in India.
 
-This is the palce where i open source my projects
+This is the place where i open source my projects
 
 I work mostly as a Full-Stack Dev 
-I have a beginner level experince in Python,Java,React,JavaSript,HTML,CSS,TAilwindCss,MySQl,Mongodb,C,C++.
+I have a Beginner level experince in Python,Java,React,JavaSript,HTML,CSS,TAilwindCss,MySQl,Mongodb,C,C++.
 Based on that i have worked on college projects as well as personal projects.
 
-🌱 I’m currently learning : Devops ,framer ,dsa and logic building 
+🌱 I’m currently learning : DEVOPS ,FRAMER ,DSA and LOGIC BUILDING ,SYSTEM DESIGN
 
 
  
@@ -24,7 +24,7 @@ Based on that i have worked on college projects as well as personal projects.
 ## A Bit About Me
 I love cats.
 
-like Reading ,Travelling, Lisning music,Drawing .
+I LIKE TO READ ,TRAVEL,MUSIC,ART .
 
 Coffee as well Tea Person.
 
